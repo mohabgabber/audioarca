@@ -131,3 +131,7 @@ For rendered frontend validation, start the app and verify:
 - `core/settings.py` auto-loads `.env` if present, so local shell commands and Docker Compose use the same variable names.
 - `example.env` must contain placeholders only.
 - `README.md`, `SECURITY.md`, and `docs/PUBLIC_RELEASE.md` are part of the public-release documentation and should remain synchronized with repository policy.
+
+## Repository security automation
+
+Keep the advanced CodeQL workflow for GitHub Actions, JavaScript/TypeScript and Python. It runs on changes to main, pull requests, manual dispatch, and a weekly schedule. Dependabot checks Python, Docker and GitHub Actions weekly. The dependency review workflow checks pull requests for new high or critical vulnerabilities.
