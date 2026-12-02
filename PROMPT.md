@@ -61,7 +61,7 @@ Prefer this stack unless there is a strong reason to deviate:
 - The `samples/` directory is for local/manual QA data. Raw `.wav`, `.mp3`, `.flac`, `.m4a`, `.ogg`, and `.txt` files under `samples/` are ignored by default.
 - Do not paste secrets, case material, voice recordings, transcripts, report PDFs, or identifying evidence metadata into public issues, pull requests, docs, or fixtures.
 - Review third-party dashboard/static asset licenses before public release. The repo vendors UI libraries, fonts, images, and template assets under `static/dash/assets`.
-- No project license has been selected yet. Do not add one without an explicit owner decision.
+- Original project material is licensed under GPL-3.0-only. Keep the GNU license text verbatim and retain the copyright and scope notice in COPYRIGHT.md. Bundled third-party assets, libraries, and fonts retain their own terms. See the notices shipped with those assets.
 
 ## Key Modules
 

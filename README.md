@@ -282,4 +282,4 @@ docker compose -f dev-compose.yml config
 
 ## License
 
-No project license has been selected yet. Add a `LICENSE` file before public release if the project should grant explicit reuse rights.
+Original project material is licensed under the [GNU General Public License, version 3 only](LICENSE.md) (GPL-3.0-only). See the [copyright notice and scope](COPYRIGHT.md).
